@@ -1,18 +1,14 @@
 
 <div align="center">
-
-  <img src="./pink-coding.gif.png" width="400" alt="Pink aesthetic coding" />
+  <img src="./pink-coding.gif.png" width="350" alt="Pink aesthetic coding" />
 
   <h1>Hi there, I'm Souha! 👋💗</h1>
 
   <h3>
-    💻 Passionate Programmer |
-    🌸 Tech Enthusiast |
-    🚀 Future Software Engineer
+    💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
   </h3>
 
-  <img src="./pink-coding.gif.png"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=FFB6D9&height=3"/>
 </div>
 
 ---
@@ -49,7 +45,7 @@
 
 ---
 
-### 🎯 My Goals
+### 💗 My Goals
 
 - ✨ Build creative and useful projects.
 - 📚 Improve my programming skills every day.
@@ -63,11 +59,9 @@
 
 <div align="center">
 
-  <img height="160"
-  src="https://github-readme-stats.vercel.app/api?username=belhajsouha55-eng&show_icons=true&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&icon_color=FF69B4&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&icon_color=FF69B4&hide_border=true" />
 
-  <img height="160"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=belhajsouha55-eng&layout=compact&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&hide_border=true" />
 
 </div>
 
@@ -77,7 +71,7 @@
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=belhajsouha55-eng&theme=rose&hide_border=true&background=FFF0F6&ring=FF69B4&fire=E75480&currStreakLabel=E75480" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose&hide_border=true&background=FFF0F6&ring=FF69B4&fire=E75480&currStreakLabel=E75480" />
 
 </div>
 
