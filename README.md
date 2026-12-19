@@ -5,7 +5,7 @@
 <h1 align="center">Hi there, I'm a Developer! 👋💗</h1>
 
 <h3 align="center">
-  💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
+  💻 Passionate Programmer | 🌸 Tech Enthusiast | 
 </h3>
 
 ---
