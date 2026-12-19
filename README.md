@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./pink-coding.gif.png" width="400" alt="Pink coding"/>
+</div>
   <h1>Hi there, I'm Souha! 👋💗</h1>
 
   <h3>
