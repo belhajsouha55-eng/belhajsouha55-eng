@@ -1,6 +1,4 @@
-<div class="tenor-gif-embed" data-postid="65100729292209495" data-share-method="host" data-aspect-ratio="1.33155" data-width="100%"><a href="https://tenor.com/view/pink-aesthetic-typing-keyboard-anime-gif-65100729292209495">Pink Aesthetic GIF</a>from <a href="https://tenor.com/search/pink-gifs">Pink GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-<div align="center">
- 
+
   <h1>Hi there, I'm Souha! 👋💗</h1>
 
   <h3>
