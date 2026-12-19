@@ -1,4 +1,18 @@
+<div align="center">
+  <img
+    src="./pink-coding.webp"
+    width="350"
+    alt="Pink aesthetic coding"
+  />
 
+  <h1>Hi there, I'm Souha! 👋💗</h1>
+
+  <h3>
+    💻 Passionate Programmer |
+    🌸 Tech Enthusiast |
+    🚀 Future Software Engineer
+  </h3>
+</div>
 <div align="center">
   <img src="./pink-coding.webp" width="350" alt="Pink aesthetic coding" />
 
