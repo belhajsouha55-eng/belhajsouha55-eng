@@ -1,26 +1,67 @@
-<p align="center">
-  <img src="./keyboard.gif" alt="Typing animation" width="420" />
-</p>
+<div align="center">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="350" alt="Girl coding on a laptop" />
+</div>
 
-<h1 align="center">Hi, I'm Souha Belhaj Ali</h1>
+<h1 align="center">Hi there, I'm a Developer! 👋💗</h1>
 
-<p align="center">
-  Business Intelligence Student @ iTeam University · Data Analytics & Finance · Tunisia
-</p>
+<h3 align="center">
+  💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
+</h3>
 
 ---
 
-### About Me
-* Focused on connecting BI, SQL/data modeling, and analytics with finance, banking, and decision-making.
-* Active with **Rewriting Code**.
+### 👩‍💻 About Me
 
-### What I'm Building
-* **Predict Churn** — End-to-end banking customer churn workflow in Python (VS Code & GitHub), framed around Tunisian banking scenarios.
-* **Medical Laboratory App (`laboratoire medicale`)** — Desktop Java + Swing application built in Eclipse.
-* **SQL & RAG Experiments** — Practicing T-SQL, Power BI, and JSON-backed retrieval workflows.
+- 🔭 I'm passionate about software development and technology.
+- 🌱 I'm currently learning programming and improving my coding skills.
+- 💻 I enjoy building projects and exploring new technologies.
+- 🎯 My goal is to become a skilled software developer.
+- 🧠 I'm interested in problem-solving, web development, and software engineering.
+- 💬 Feel free to ask me about programming and technology.
+- ⚡ Fun fact: I turn coffee ☕ into code!
 
-### Stack & Tools
-`Python` `SQL` `T-SQL` `Power BI` `Java` `Swing` `Eclipse` `VS Code` `Git` `HTML` `CSS`
+---
 
-### Connect
-* GitHub: [belhajsouha55-eng](https://github.com/belhajsouha55-eng)
+### 🛠️ Languages and Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,php,go,rust,ruby,dotnet,firebase,aws,docker,kubernetes,git,github,vscode,mysql" />
+</div>
+
+---
+
+### 📚 Currently Learning
+
+- 🌐 Frontend Development
+- ⚙️ Backend Development
+- 🗄️ Databases and SQL
+- 🧩 Data Structures and Algorithms
+- 🔐 Software Engineering Fundamentals
+
+---
+
+### 🎯 My Goals
+
+- Build creative and useful projects.
+- Improve my programming skills every day.
+- Contribute to open-source projects.
+- Learn new programming languages.
+- Become a professional software engineer.
+
+
+---
+
+### 🔥 GitHub Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+<h3 align="center">💗 Keep Learning, Keep Coding, Keep Growing! 🚀</h3>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</div>
+geta gif that has the same vibes as me
