@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./pink-coding.gif" width="400" alt="Pink aesthetic coding" />
+  <img src="./pink-coding.gif.png" width="400" alt="Pink aesthetic coding" />
 
   <h1>Hi there, I'm Souha! 👋💗</h1>
 
@@ -11,7 +11,7 @@
     🚀 Future Software Engineer
   </h3>
 
-  <img src="./pink-coding.gif"/>
+  <img src="./pink-coding.gif.png"/>
 
 </div>
 
