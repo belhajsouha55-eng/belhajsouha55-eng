@@ -1,56 +1,75 @@
+
 <div align="center">
-  <img
-    height="180"
-    src="YOUR_GIRL_GIF_URL"
-    alt="Cute girl GIF"
-  />
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="350" alt="Girl coding on a laptop" />
 </div>
 
-###
+<h1 align="center">Hi there, I'm a Developer! 👋💗</h1>
 
-<h1 align="center">hey there 👋</h1>
+<h3 align="center">
+  💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
+</h3>
 
-###
+---
 
-<h3 align="left">👩‍💻 About Me</h3>
+### 👩‍💻 About Me
 
-###
+- 🔭 I'm passionate about software development and technology.
+- 🌱 I'm currently learning programming and improving my coding skills.
+- 💻 I enjoy building projects and exploring new technologies.
+- 🎯 My goal is to become a skilled software developer.
+- 🧠 I'm interested in problem-solving, web development, and software engineering.
+- 💬 Feel free to ask me about programming and technology.
+- ⚡ Fun fact: I turn coffee ☕ into code!
 
-<p align="left">
-  I'm ... from ....<br><br>
-  - 🔭 I’m working as ...<br>
-  - 📚 I'm currently learning ...<br>
-  - ⚡ In my free time I ...
-</p>
+---
 
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
+### 🛠️ Languages and Tools
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="rust logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-plain-wordmark.svg" height="40" alt="ruby logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" height="40" alt="dot-net logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="aws logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/circleci/circleci-plain.svg" height="40" alt="circleci logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,php,go,rust,ruby,dotnet,firebase,aws,docker,kubernetes,git,github,vscode,mysql" />
 </div>
 
-###
+---
 
-<h3 align="left">🔥 My Stats :</h3>
+### 📚 Currently Learning
 
-###
+- 🌐 Frontend Development
+- ⚙️ Backend Development
+- 🗄️ Databases and SQL
+- 🧩 Data Structures and Algorithms
+- 🔐 Software Engineering Fundamentals
+
+---
+
+### 🎯 My Goals
+
+- Build creative and useful projects.
+- Improve my programming skills every day.
+- Contribute to open-source projects.
+- Learn new programming languages.
+- Become a professional software engineer.
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</div>
+
+---
+
+### 🔥 GitHub Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+<h3 align="center">💗 Keep Learning, Keep Coding, Keep Growing! 🚀</h3>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</div>
