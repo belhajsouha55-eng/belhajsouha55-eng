@@ -1,17 +1,19 @@
 
 <div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="350" alt="Girl coding on a laptop" />
+  <img src="./pink-coding.webp" width="350" alt="Pink aesthetic coding" />
+
+  <h1>Hi there, I'm Souha! 👋💗</h1>
+
+  <h3>
+    💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
+  </h3>
+
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=FFB6D9&height=3"/>
 </div>
-
-<h1 align="center">Hi there, I'm a Developer! 👋💗</h1>
-
-<h3 align="center">
-  💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
-</h3>
 
 ---
 
-### 👩‍💻 About Me
+### 🎀 About Me
 
 - 🔭 I'm passionate about software development and technology.
 - 🌱 I'm currently learning programming and improving my coding skills.
@@ -25,13 +27,15 @@
 
 ### 🛠️ Languages and Tools
 
-<div align="left">
+<div align="center">
+
   <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,php,go,rust,ruby,dotnet,firebase,aws,docker,kubernetes,git,github,vscode,mysql" />
+
 </div>
 
 ---
 
-### 📚 Currently Learning
+### 🌷 Currently Learning
 
 - 🌐 Frontend Development
 - ⚙️ Backend Development
@@ -41,21 +45,24 @@
 
 ---
 
-### 🎯 My Goals
+### 💗 My Goals
 
-- Build creative and useful projects.
-- Improve my programming skills every day.
-- Contribute to open-source projects.
-- Learn new programming languages.
-- Become a professional software engineer.
+- ✨ Build creative and useful projects.
+- 📚 Improve my programming skills every day.
+- 🌍 Contribute to open-source projects.
+- 💻 Learn new programming languages.
+- 🚀 Become a professional software engineer.
 
 ---
 
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&icon_color=FF69B4&hide_border=true" />
+
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&hide_border=true" />
+
 </div>
 
 ---
@@ -63,13 +70,18 @@
 ### 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose&hide_border=true&background=FFF0F6&ring=FF69B4&fire=E75480&currStreakLabel=E75480" />
+
 </div>
 
 ---
 
-<h3 align="center">💗 Keep Learning, Keep Coding, Keep Growing! 🚀</h3>
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+
+  <h3>💗 Keep Learning, Keep Coding, Keep Growing! 🎀</h3>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=120&section=footer"/>
+
 </div>
+
