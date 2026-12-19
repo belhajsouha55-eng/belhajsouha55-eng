@@ -1,85 +1,26 @@
-<div align="center">
-  <img src="./pink-coding.gif.png" width="400" alt="Pink coding"/>
-</div>
-  <h1>Hi there, I'm Souha! 👋💗</h1>
+<p align="center">
+  <img src="./keyboard.gif" alt="Typing animation" width="420" />
+</p>
 
-  <h3>
-    💻 Passionate Programmer | 🌸 Tech Enthusiast | 🚀 Future Software Engineer
-  </h3>
+<h1 align="center">Hi, I'm Souha Belhaj Ali</h1>
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=FFB6D9&height=3"/>
-</div>
+<p align="center">
+  Business Intelligence Student @ iTeam University · Data Analytics & Finance · Tunisia
+</p>
 
 ---
 
-### 🎀 About Me
+### About Me
+* Focused on connecting BI, SQL/data modeling, and analytics with finance, banking, and decision-making.
+* Active with **Rewriting Code**.
 
-- 🔭 I'm passionate about software development and technology.
-- 🌱 I'm currently learning programming and improving my coding skills.
-- 💻 I enjoy building projects and exploring new technologies.
-- 🎯 My goal is to become a skilled software developer.
-- 🧠 I'm interested in problem-solving, web development, and software engineering.
-- 💬 Feel free to ask me about programming and technology.
-- ⚡ Fun fact: I turn coffee ☕ into code!
+### What I'm Building
+* **Predict Churn** — End-to-end banking customer churn workflow in Python (VS Code & GitHub), framed around Tunisian banking scenarios.
+* **Medical Laboratory App (`laboratoire medicale`)** — Desktop Java + Swing application built in Eclipse.
+* **SQL & RAG Experiments** — Practicing T-SQL, Power BI, and JSON-backed retrieval workflows.
 
----
+### Stack & Tools
+`Python` `SQL` `T-SQL` `Power BI` `Java` `Swing` `Eclipse` `VS Code` `Git` `HTML` `CSS`
 
-### 🛠️ Languages and Tools
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,php,go,rust,ruby,dotnet,firebase,aws,docker,kubernetes,git,github,vscode,mysql" />
-
-</div>
-
----
-
-### 🌷 Currently Learning
-
-- 🌐 Frontend Development
-- ⚙️ Backend Development
-- 🗄️ Databases and SQL
-- 🧩 Data Structures and Algorithms
-- 🔐 Software Engineering Fundamentals
-
----
-
-### 💗 My Goals
-
-- ✨ Build creative and useful projects.
-- 📚 Improve my programming skills every day.
-- 🌍 Contribute to open-source projects.
-- 💻 Learn new programming languages.
-- 🚀 Become a professional software engineer.
-
----
-
-### 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&icon_color=FF69B4&hide_border=true" />
-
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&bg_color=FFF0F6&title_color=E75480&text_color=7D5260&hide_border=true" />
-
-</div>
-
----
-
-### 🔥 GitHub Streak
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=rose&hide_border=true&background=FFF0F6&ring=FF69B4&fire=E75480&currStreakLabel=E75480" />
-
-</div>
-
----
-
-<div align="center">
-
-  <h3>💗 Keep Learning, Keep Coding, Keep Growing! 🎀</h3>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=120&section=footer"/>
-
-</div>
+### Connect
+* GitHub: [belhajsouha55-eng](https://github.com/belhajsouha55-eng)
