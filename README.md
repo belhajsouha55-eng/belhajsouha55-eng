@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./pink-coding.webp" width="400" alt="Pink aesthetic coding" />
+  <img src="./pink-coding.gif" width="400" alt="Pink aesthetic coding" />
 
   <h1>Hi there, I'm Souha! 👋💗</h1>
 
