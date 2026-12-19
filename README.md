@@ -11,7 +11,7 @@
     🚀 Future Software Engineer
   </h3>
 
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=FFB6D9&height=3"/>
+  <img src="./pink-coding.gif"/>
 
 </div>
 
